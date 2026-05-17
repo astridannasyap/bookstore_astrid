@@ -68,7 +68,7 @@ export const deleteBook = async (id) => {
   try {
     const token = localStorage.getItem("accessToken");
 
-    const response = await axios.delete(`http:00/api/books/${id}`, {
+    const response = await axios.delete(`http://127.0.0.1:8000/api/books/${id}`, {
       headers: {
         Authorization: `Bearer ${token}`,
       },
