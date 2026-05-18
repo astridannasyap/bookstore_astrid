@@ -41,11 +41,11 @@ export default function GenreCreate() {
           {/* Header */}
           <div className="mb-4">
             <h2 className="fw-bold mb-1">
-              Create Genre
+              Create Kategori
             </h2>
 
             <p className="text-muted mb-0">
-              Tambahkan genre baru
+              Tambahkan Kategori baru
             </p>
           </div>
 
@@ -54,7 +54,7 @@ export default function GenreCreate() {
 
             <div className="mb-3">
               <label className="form-label fw-semibold">
-                Genre Name
+                Kategori Name
               </label>
 
               <input

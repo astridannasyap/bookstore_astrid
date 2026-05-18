@@ -39,11 +39,11 @@ export default function AdminGenres() {
 
           <div>
             <h4 className="fw-bold mb-1">
-              Genres
+              Kategori Genres
             </h4>
 
             <p className="text-muted mb-0">
-              Manage genre data
+              Manage kategori genre
             </p>
           </div>
 
@@ -52,7 +52,7 @@ export default function AdminGenres() {
             className="btn btn-primary"
           >
             <i className="bi bi-plus-circle me-2"></i>
-            Add Genre
+            Add Kategori
           </Link>
         </div>
 
